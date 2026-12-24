@@ -1153,3 +1153,20 @@ body.dark .site-footer {
     animation: none;
   }
 }
+
+
+/* Tablet / small window fix: 6 menu links + Dark
+   do not fit well under 820px, so Menu button
+   shows earlier and hero stacks. */
+@media (max-width: 820px) {
+  #menu-button { display: block; min-height: 44px; }
+  #theme-button { min-height: 44px; }
+  nav { order: 3; width: 100%; }
+  .header-buttons { order: 2; }
+  body.js .nav-list { display: none; flex-direction: column; gap: 4px; width: 100%; padding-top: 6px; }
+  body.js .nav-list.open { display: flex; }
+  .nav-list li { width: 100%; }
+  .nav-list a { display: flex; align-items: center; min-height: 44px; width: 100%; }
+  .hero-flex { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .hero .profile-photo { width: 220px; height: 275px; align-self: center; }
+}
