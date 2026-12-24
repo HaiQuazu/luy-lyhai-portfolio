@@ -1272,3 +1272,10 @@ body.dark .skill-category { border-top-color: #333333; }
 body.dark .skill-tag { border-color: #444444; }
 body.dark .skill-tag:hover { background-color: #ffffff; color: #000000; }
 @media (max-width: 640px) { .skill-category { grid-template-columns: 1fr; gap: 10px; padding: 14px 0; } }
+/* Compact project gallery */
+.project-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+@media (min-width: 768px) { .project-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1200px) { .project-grid { grid-template-columns: repeat(3, 1fr); } }
+.project-text { padding: 16px; }
+.project-text p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.project-card { height: 100%; }
