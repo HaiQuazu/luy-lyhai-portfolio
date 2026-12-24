@@ -1226,3 +1226,8 @@ input, textarea {
 }
 /* Top bar stays above animated content when scrolling */
 .site-header { z-index: 1000; }
+/* Footer follows theme: light footer in light mode */
+.site-footer { background-color: #ffffff; color: #111111; border-top: 1px solid #111111; }
+.site-footer a { color: #111111; }
+body.dark .site-footer { background-color: #000000; color: #ffffff; }
+body.dark .site-footer a { color: #ffffff; }
