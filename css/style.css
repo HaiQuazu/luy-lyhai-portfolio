@@ -1187,3 +1187,4 @@ body.dark .site-footer {
 input, textarea {
   border-radius: 12px;
 }
+.tag { border-radius: 999px; }
