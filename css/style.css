@@ -1290,3 +1290,11 @@ body.dark .skill-tag img[src$="github.svg"] { filter: invert(1); }
 /* GitHub icon stays visible on hover */
 .skill-tag:hover img[src$="github.svg"] { filter: invert(1); }
 body.dark .skill-tag:hover img[src$="github.svg"] { filter: none; }
+.contact-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 20px; }
+.contact-card { display: flex; align-items: center; gap: 14px; border: 1px solid #cccccc; border-radius: 20px; padding: 16px 18px; text-decoration: none; }
+.contact-card img { width: 28px; height: 28px; object-fit: contain; }
+.contact-card span { display: flex; flex-direction: column; }
+.contact-card small { opacity: .7; }
+body.dark .contact-card { border-color: #444444; }
+body.dark .contact-card img[src$="github.svg"] { filter: invert(1); }
+@media (max-width: 640px) { .contact-cards { grid-template-columns: 1fr; } }
