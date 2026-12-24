@@ -1252,3 +1252,7 @@ body.dark .site-footer { border-top: 2px solid #444444; }
   .project-grid { grid-template-columns: repeat(2, 1fr); }
 }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+/* iOS round contact form */
+.contact-form, form { border-radius: 20px; }
+input, textarea, select { border-radius: 16px; }
+form button, .contact-form button { border-radius: 999px; }
