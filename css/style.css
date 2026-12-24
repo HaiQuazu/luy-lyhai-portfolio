@@ -1256,3 +1256,9 @@ body.dark .site-footer { border-top: 2px solid #444444; }
 .contact-form, form { border-radius: 20px; }
 input, textarea, select { border-radius: 16px; }
 form button, .contact-form button { border-radius: 999px; }
+/* Version 2 project cards */
+.project-card { height: 100%; }
+.project-picture-box { aspect-ratio: 4 / 3; }
+.project-picture { width: 100%; height: 100%; object-fit: cover; }
+.project-details { margin-top: 10px; }
+.project-details summary { cursor: pointer; font-weight: bold; min-height: 44px; display: flex; align-items: center; }
