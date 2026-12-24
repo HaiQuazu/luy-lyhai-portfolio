@@ -1247,3 +1247,8 @@ body.dark .site-footer { border-top: 2px solid #444444; }
 /* Subtle hover instead of entrance animations */
 .hero, section, .page-title, .site-footer { animation: none; }
 .box:hover, .skill:hover, .project-card:hover, .contact-row:hover { transform: translateY(-2px); }
+/* Professional refinement: roomier project cards */
+@media (min-width: 901px) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+}
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
