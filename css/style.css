@@ -1235,3 +1235,12 @@ body.dark .site-footer a { color: #ffffff; }
 .project-card a, .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
 .site-footer { border-top: 2px solid #111111; }
 body.dark .site-footer { border-top: 2px solid #444444; }
+/* Compact footer, subtle hover */
+.site-footer { padding: 24px 0 18px; animation: none; }
+.site-footer p { margin: 4px 0; }
+.footer-label { font-weight: bold; margin-top: 14px; }
+.footer-nav, .footer-contacts { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.site-footer a { transition: opacity .2s ease; }
+.site-footer a:hover { opacity: .65; transform: none; }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 14px; }
+@media (max-width: 640px) { .footer-bottom { flex-direction: column; align-items: flex-start; gap: 4px; } }
