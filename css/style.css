@@ -1287,3 +1287,6 @@ body.dark .skill-tag img[src$="github.svg"] { filter: invert(1); }
 /* Equal footer spacing */
 .site-footer .footer-label { margin-top: 24px; }
 .site-footer .footer-bottom { margin-top: 24px; }
+/* GitHub icon stays visible on hover */
+.skill-tag:hover img[src$="github.svg"] { filter: invert(1); }
+body.dark .skill-tag:hover img[src$="github.svg"] { filter: none; }
