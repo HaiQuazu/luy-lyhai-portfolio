@@ -1284,3 +1284,6 @@ body.dark .skill-tag:hover { background-color: #ffffff; color: #000000; }
 body.dark .skill-tag img[src$="github.svg"] { filter: invert(1); }
 .skill-tag { min-height: 44px; padding: 8px 15px; }
 .skill-tags { gap: 10px; }
+/* Equal footer spacing */
+.site-footer .footer-label { margin-top: 24px; }
+.site-footer .footer-bottom { margin-top: 24px; }
