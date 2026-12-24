@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Luy Lyhai on GitHub, Gmail, Telegram and Facebook.">
+  <title>Luy Lyhai - Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- LL logo in the browser tab -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- One JavaScript file for every page. defer means
+       the browser reads the HTML first, then runs it. -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Header and navigation: the same on every page -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-box">LL</span>
+        <span>Luy Lyhai</span>
+      </a>
+      <nav>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#journey">Journey</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Header buttons: Dark / Light always shows.
+           Menu only shows on phones (see style.css) and
+           JavaScript opens and closes the menu list.
+           Dark / Light: JavaScript changes the class on
+           body, CSS changes the colours. -->
+      <div class="header-buttons">
+        <button id="theme-button" type="button">Dark</button>
+        <button id="menu-button" type="button"
+                aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-title">
+      <div class="container">
+        <p class="label">Get in Touch</p>
+        <h1>Contact Me</h1>
+        <p>You can contact me on GitHub, Gmail,
+           Telegram or Facebook, or send a message
+           with the form below.</p>
+      </div>
+    </section>
+
+    <!-- 01 Contact platforms -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">01</p>
+          <h2>Find me online</h2>
+        </div>
+
+        <a class="contact-row" href="https://github.com/HaiQuazu"
+           target="_blank" rel="noopener">
+          <img class="github-icon" src="images/icons/github.svg" alt="GitHub icon" loading="lazy" decoding="async">
+          <div>
+            <strong>GitHub</strong>
+            <span>github.com/HaiQuazu</span>
+          </div>
+        </a>
+
+        <a class="contact-row" href="mailto:haizin115@gmail.com">
+          <img src="images/icons/gmail.svg" alt="Gmail icon" loading="lazy" decoding="async">
+          <div>
+            <strong>Gmail</strong>
+            <span>haizin115@gmail.com</span>
+          </div>
+        </a>
+
+
+        <a class="contact-row" href="https://t.me/luylyhai"
+           target="_blank" rel="noopener">
+          <img src="images/icons/telegram.svg" alt="Telegram icon" loading="lazy" decoding="async">
+          <div>
+            <strong>Telegram</strong>
+            <span>@luylyhai</span>
+          </div>
+        </a>
+
+        <a class="contact-row" href="https://www.facebook.com/luylyhai115"
+           target="_blank" rel="noopener">
+          <img src="images/icons/facebook.svg" alt="Facebook icon" loading="lazy" decoding="async">
+          <div>
+            <strong>Facebook</strong>
+            <span>luylyhai115</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 02 Message form -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">02</p>
+          <h2>Send a message</h2>
+        </div>
+
+        <!-- This form has no server, so JavaScript prepares
+             an email instead: it puts the subject and message
+             into a mailto link, and the visitor taps
+             "Open in email app" to send it from their own
+             email app. -->
+        <form id="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Write your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Write your email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="What is this about?" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6"
+                      placeholder="Write your message" required></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+          <!-- JavaScript writes the message here and fills
+               in this email link. hidden = not shown until
+               the form is sent. -->
+          <p id="form-message"></p>
+          <p><a id="form-email-link" class="btn btn-black"
+                href="mailto:haizin115@gmail.com" hidden>Open in email app</a></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Luy Lyhai</strong> - Software Development Student</p>
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="projects.html">Projects</a> |
+        <a href="index.html#journey">Journey</a> |
+        <a href="contact.html">Contact</a>
+      </p>
+      <p>&copy; <span id="year">2026</span> Luy Lyhai</p>
+    </div>
+  </footer>
+
+</body>
+</html>

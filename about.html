@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Luy Lyhai, a software development student. Skills: Flutter, Dart, Kotlin, Java, C#, C++, PHP, Laravel, HTML, CSS, JavaScript, Node.js and Postman.">
+  <title>Luy Lyhai - About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- LL logo in the browser tab -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- One JavaScript file for every page. defer means
+       the browser reads the HTML first, then runs it. -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Header and navigation: the same on every page -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-box">LL</span>
+        <span>Luy Lyhai</span>
+      </a>
+      <nav>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#journey">Journey</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Header buttons: Dark / Light always shows.
+           Menu only shows on phones (see style.css) and
+           JavaScript opens and closes the menu list.
+           Dark / Light: JavaScript changes the class on
+           body, CSS changes the colours. -->
+      <div class="header-buttons">
+        <button id="theme-button" type="button">Dark</button>
+        <button id="menu-button" type="button"
+                aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page title with my profile -->
+    <!-- My profile photo: local file, white background -->
+    <section class="page-title">
+      <div class="container">
+        <div class="profile">
+          <img class="profile-photo" src="images/profile.jpg" alt="Luy Lyhai">
+          <div>
+            <h1>Luy Lyhai</h1>
+            <p>Software Development Student</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 About me -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">01</p>
+          <h2>About me</h2>
+        </div>
+        <p class="lead">
+          I am a software development student. I learn web and
+          mobile development and practise by building small
+          projects, like this portfolio website and my first
+          Flutter app.
+        </p>
+        <!-- EDIT: add more about yourself here later -->
+        <div class="box-grid">
+          <article class="box">
+            <h3>Web Development</h3>
+            <p>Front-end with HTML, CSS and JavaScript.
+               Back-end with PHP, Laravel and Node.js.</p>
+          </article>
+          <article class="box">
+            <h3>Mobile Development</h3>
+            <p>Learning Dart, Flutter and Kotlin to build mobile apps.</p>
+          </article>
+          <article class="box">
+            <h3>APIs and Tools</h3>
+            <p>I use Postman to test APIs and VS Code to write code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Education -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">02</p>
+          <h2>Education</h2>
+        </div>
+        <div class="box">
+          <h3>Royal University of Phnom Penh (RUPP)</h3>
+          <p>Front-End Web Development I</p>
+          <p>I made this portfolio for my Front-End Web
+             Development I course. I study software
+             development, including web development, mobile
+             development and programming.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Skills -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">03</p>
+          <h2>Skills I have learned</h2>
+        </div>
+      <!-- Languages first, then frameworks and tools.
+           Every icon is a local file in images/icons/,
+           so no internet is needed to show them. -->
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <div class="skill-grid">
+          <div class="skill"><img src="images/icons/dart.svg" alt="Dart icon" loading="lazy" decoding="async"><p>Dart</p></div>
+          <div class="skill"><img src="images/icons/kotlin.svg" alt="Kotlin icon" loading="lazy" decoding="async"><p>Kotlin</p></div>
+          <div class="skill"><img src="images/icons/java.svg" alt="Java icon" loading="lazy" decoding="async"><p>Java</p></div>
+          <div class="skill"><img src="images/icons/csharp.svg" alt="C# icon" loading="lazy" decoding="async"><p>C#</p></div>
+          <div class="skill"><img src="images/icons/cplusplus.svg" alt="C++ icon" loading="lazy" decoding="async"><p>C++</p></div>
+          <div class="skill"><img src="images/icons/php.svg" alt="PHP icon" loading="lazy" decoding="async"><p>PHP</p></div>
+          <div class="skill"><img src="images/icons/javascript.svg" alt="JavaScript icon" loading="lazy" decoding="async"><p>JavaScript</p></div>
+          <div class="skill"><img src="images/icons/html5.svg" alt="HTML icon" loading="lazy" decoding="async"><p>HTML</p></div>
+          <div class="skill"><img src="images/icons/css3.svg" alt="CSS icon" loading="lazy" decoding="async"><p>CSS</p></div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Frameworks &amp; Tools</h3>
+        <div class="skill-grid">
+          <div class="skill"><img src="images/icons/flutter.svg" alt="Flutter icon" loading="lazy" decoding="async"><p>Flutter</p></div>
+          <div class="skill"><img src="images/icons/laravel.svg" alt="Laravel icon" loading="lazy" decoding="async"><p>Laravel</p></div>
+          <div class="skill"><img src="images/icons/nodejs.svg" alt="Node.js icon" loading="lazy" decoding="async"><p>Node.js</p></div>
+          <div class="skill"><img src="images/icons/postman.svg" alt="Postman icon" loading="lazy" decoding="async"><p>Postman</p></div>
+          <div class="skill"><img src="images/icons/vscode.svg" alt="VS Code icon" loading="lazy" decoding="async"><p>VS Code</p></div>
+          <div class="skill"><img src="images/icons/android-studio.svg" alt="Android Studio icon" loading="lazy" decoding="async"><p>Android Studio</p></div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- 04 Contact -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">04</p>
+          <h2>Contact</h2>
+        </div>
+        <p>Email:
+          <a href="mailto:haizin115@gmail.com">haizin115@gmail.com</a>
+        </p>
+        <p><a class="btn btn-black" href="contact.html">Contact Me</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Luy Lyhai</strong> - Software Development Student</p>
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="projects.html">Projects</a> |
+        <a href="index.html#journey">Journey</a> |
+        <a href="contact.html">Contact</a>
+      </p>
+      <p>&copy; <span id="year">2026</span> Luy Lyhai</p>
+    </div>
+  </footer>
+
+</body>
+</html>

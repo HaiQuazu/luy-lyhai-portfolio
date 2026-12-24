@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Luy Lyhai: MomBiz, Habit Tracker, ShirtShop, Salad App, Edu Admin App and a portfolio website.">
+  <title>Luy Lyhai - Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- LL logo in the browser tab -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- One JavaScript file for every page. defer means
+       the browser reads the HTML first, then runs it. -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Header and navigation: the same on every page -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">
+        <span class="logo-box">LL</span>
+        <span>Luy Lyhai</span>
+      </a>
+      <nav>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="projects.html">Projects</a></li>
+          <li><a href="index.html#journey">Journey</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Header buttons: Dark / Light always shows.
+           Menu only shows on phones (see style.css) and
+           JavaScript opens and closes the menu list.
+           Dark / Light: JavaScript changes the class on
+           body, CSS changes the colours. -->
+      <div class="header-buttons">
+        <button id="theme-button" type="button">Dark</button>
+        <button id="menu-button" type="button"
+                aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-title">
+      <div class="container">
+        <p class="label">My Work</p>
+        <h1>Projects</h1>
+        <p>Small projects I made while learning web and
+           mobile development. I will add more here.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">01</p>
+          <h2>Projects I have built</h2>
+        </div>
+
+        <!-- Filter buttons: JavaScript shows only the
+             projects in the group you click. -->
+        <div class="filter-row">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="mobile">Mobile</button>
+        </div>
+
+        <div class="project-grid">
+
+        <!-- Project 1: MomBiz, my Flutter app.
+             The picture is a real screenshot of the app. -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/mombiz-collage-ui.jpg"
+                 alt="MomBiz app screens" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>MomBiz</h3>
+            <p>A Flutter app in Khmer for a family shop. It manages customers, sales, customer debt, and egg orders.</p>
+            <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            </div>
+            <p class="year">2026</p>
+            <p><a href="https://github.com/HaiQuazu/MomBiz" target="_blank" rel="noopener">View on GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project 2: Habit Tracker, my Flutter app.
+             The picture is a real screenshot of the app. -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/habit-collage-light-ui.jpg"
+                 alt="Habit Tracker app screens" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>Habit Tracker</h3>
+            <p>A Flutter app to build daily habits. It has today's progress, streaks, a calendar, statistics, and achievement badges.</p>
+            <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            </div>
+            <p class="year">2026</p>
+            <p><a href="https://github.com/HaiQuazu/habit-tracker" target="_blank" rel="noopener">View on GitHub</a></p>
+          </div>
+        </article>
+
+        <!-- Project 3: ShirtShop, my Flutter shopping app.
+             The picture is a real screenshot of the app. -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/shirtshop-collage-ui.jpg"
+                 alt="ShirtShop app screens" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>ShirtShop</h3>
+            <p>A Flutter shopping app for clothes. Users can search products, filter by category, save favorites, add items to cart, and check out.</p>
+            <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            </div>
+            <p class="year">2026</p>
+            <!-- EDIT: add GitHub link after pushing ShirtShop. -->
+          </div>
+        </article>
+
+        <!-- Project 4: Salad App, my Flutter food app.
+             The picture is a real screenshot of the app. -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/salad-collage-caprese-ui.jpg"
+                 alt="Salad App screens" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>Salad App</h3>
+            <p>A Flutter food app for healthy salads. Users can search food, see price, rating and time, open food details with ingredients, and add to cart.</p>
+            <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            </div>
+            <p class="year">2026</p>
+            <!-- EDIT: add GitHub link if pushed. -->
+          </div>
+        </article>
+
+        <!-- Project 5: Edu Admin App, our Flutter team project.
+             The picture shows 3 real screens of the app. -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/edu-admin-collage-full-ui.jpg"
+                 alt="Edu Admin App screens" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>Edu Admin App</h3>
+            <p>A Flutter school admin app for our team project. It has a dashboard for students, teachers, parents and classes, attendance today, student directory, and add student form.</p>
+            <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            </div>
+            <p class="year">2026</p>
+            <p><a href="https://github.com/EduManageTeam/edu_admin_app" target="_blank" rel="noopener">View on GitHub</a></p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-picture-box">
+            <img class="project-picture" src="images/projects/portfolio-website.jpg"
+                 alt="Personal Portfolio Website home page" loading="lazy" decoding="async">
+          </div>
+          <div class="project-text">
+            <h3>Personal Portfolio Website</h3>
+            <p>This website. I built it with HTML, CSS and JavaScript to practise semantic elements, Flexbox, CSS Grid, the DOM and events.</p>
+            <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            </div>
+            <p class="year">2026</p>
+          </div>
+        </article>
+
+
+        </div>
+
+        <!-- EDIT: copy one project above and paste it here
+             when you make a new project. Change the title,
+             text, tags and year. -->
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="label">02</p>
+          <h2>Coming next</h2>
+        </div>
+        <p class="lead">
+          Learning now: HTML, CSS, JavaScript, Flutter,
+          Dart, Laravel, C# and Kotlin. As I keep learning,
+          I will add new projects to this page.
+        </p>
+        <p><a class="btn btn-black" href="contact.html">Contact Me</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Luy Lyhai</strong> - Software Development Student</p>
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="projects.html">Projects</a> |
+        <a href="index.html#journey">Journey</a> |
+        <a href="contact.html">Contact</a>
+      </p>
+      <p>&copy; <span id="year">2026</span> Luy Lyhai</p>
+    </div>
+  </footer>
+
+</body>
+</html>
