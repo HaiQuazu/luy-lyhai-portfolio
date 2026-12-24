@@ -1231,3 +1231,7 @@ input, textarea {
 .site-footer a { color: #111111; }
 body.dark .site-footer { background-color: #000000; color: #ffffff; }
 body.dark .site-footer a { color: #ffffff; }
+/* Final polish */
+.project-card a, .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer { border-top: 2px solid #111111; }
+body.dark .site-footer { border-top: 2px solid #444444; }
