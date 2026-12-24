@@ -1282,3 +1282,5 @@ body.dark .skill-tag:hover { background-color: #ffffff; color: #000000; }
 .skill-tag { display: inline-flex; align-items: center; gap: 7px; }
 .skill-tag img { width: 20px; height: 20px; object-fit: contain; }
 body.dark .skill-tag img[src$="github.svg"] { filter: invert(1); }
+.skill-tag { min-height: 44px; padding: 8px 15px; }
+.skill-tags { gap: 10px; }
