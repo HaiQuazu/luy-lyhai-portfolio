@@ -1,0 +1,1134 @@
+/* Luy Lyhai portfolio - black and white UI, icons in their own colours */
+/* One stylesheet for all four pages. JavaScript (js/main.js)
+   only adds or removes classes like dark, open and hidden;
+   this file decides what those classes look like.
+   Responsive design: the normal rules below are for desktop.
+   At the bottom, media queries change the layout for tablet,
+   phone and small phone screens. */
+
+* {
+  box-sizing: border-box;
+}
+
+/* The Journey menu link jumps to the Learning Journey
+   section. scroll-behavior makes that jump slide
+   smoothly instead of teleporting. */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Keyboard focus: when you Tab through links and
+   buttons, :focus-visible shows a thick outline so
+   you can see where you are. Mouse clicks do not
+   show it, only keyboard use. */
+:focus-visible {
+  outline: 3px solid #111111;
+  outline-offset: 2px;
+}
+
+/* The sticky header must not cover the Journey
+   heading when we jump to it. */
+#journey {
+  scroll-margin-top: 80px;
+}
+
+/* Responsive: a picture can never be wider than its box,
+   so it cannot push the page sideways on a small screen. */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+}
+
+a {
+  color: #111111;
+  /* Long links (like an email address) can break onto
+     the next line instead of overflowing the screen. */
+  overflow-wrap: break-word;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header and navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #111111;
+}
+
+.nav-wrap {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo-box {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #444444;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  color: #111111;
+  text-decoration: underline;
+}
+
+/* Home hero */
+.hero {
+  padding: 72px 0 56px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.label {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #444444;
+  margin: 0 0 14px 0;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.1;
+  margin: 0 0 12px 0;
+}
+
+.role {
+  font-size: 20px;
+  margin: 0 0 16px 0;
+}
+
+.intro {
+  max-width: 620px;
+  color: #444444;
+  margin: 0 0 28px 0;
+}
+
+.btn-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid #111111;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-black {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.btn-white {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.btn-white:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+/* Page title on About / Projects / Contact */
+.page-title {
+  padding: 52px 0 36px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.page-title h1 {
+  font-size: 42px;
+  margin: 0 0 10px 0;
+}
+
+.page-title p {
+  color: #444444;
+  max-width: 620px;
+  margin: 0;
+}
+
+/* Sections with numbered headings */
+.section {
+  padding: 48px 0;
+}
+
+.section-head {
+  border-top: 2px solid #111111;
+  padding-top: 16px;
+  margin-bottom: 24px;
+}
+
+.section-head h2 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.section-head .label {
+  margin-bottom: 6px;
+}
+
+.lead {
+  color: #444444;
+  max-width: 680px;
+}
+
+/* Simple bordered boxes */
+.box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.box {
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.box h3 {
+  margin-top: 0;
+}
+
+.box p {
+  color: #444444;
+  margin-bottom: 0;
+}
+
+/* Skills: icon + name. Icons keep their original colours. */
+.skill-group {
+  margin-top: 28px;
+}
+
+.skill-group h3 {
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #444444;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.skill {
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 18px 12px;
+  text-align: center;
+}
+
+/* No background, padding or rounded corners on the icon
+   itself: the SVG files are transparent, so the card
+   colour shows through in light mode AND dark mode.
+   (A white background here would show as a white square
+   behind every icon in dark mode.) */
+.skill img {
+  display: block;
+  margin: 0 auto;
+  width: 42px;
+  height: 42px;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+.skill p {
+  margin: 10px 0 0 0;
+  font-weight: bold;
+  /* One line, centered: "Android Studio" must not
+     wrap onto two lines like the other names. */
+  white-space: nowrap;
+  text-align: center;
+}
+
+.skill:hover {
+  background-color: #f5f5f5;
+  border-color: #111111;
+  color: #111111;
+}
+
+/* Project and journey lists */
+.list-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #dddddd;
+  padding: 20px 0;
+}
+
+.list-row div {
+  min-width: 0;
+}
+
+.list-row h3 {
+  margin: 0 0 6px 0;
+}
+
+.list-row p {
+  color: #444444;
+  margin: 0;
+  max-width: 640px;
+}
+
+.year {
+  font-family: "Courier New", monospace;
+  color: #444444;
+  white-space: nowrap;
+}
+
+.tag-row {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  border: 1px solid #111111;
+  border-radius: 4px;
+  padding: 2px 9px;
+  font-size: 13px;
+  font-family: "Courier New", monospace;
+}
+
+
+/* Project cards with a picture on top */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+/* Every project picture area has the same shape:
+   aspect-ratio 4/3 means width : height = 4 : 3,
+   so all cards line up at every screen width.
+   Flexbox centers the picture in the area, and
+   overflow: hidden keeps it inside the card. */
+.project-picture-box {
+  aspect-ratio: 4 / 3;
+  background-color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid #cccccc;
+}
+
+/* Wide pictures fill the whole picture area.
+   The four mobile app pictures are collages:
+   3 phone screens side by side in one wide
+   picture, so they fill the area beautifully
+   instead of one small phone in the middle.
+   width and height 100% make the picture fill
+   the 4/3 area, and object-fit: cover fills it
+   without stretching the picture out of shape. */
+.project-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.project-text {
+  padding: 18px;
+}
+
+.project-text h3 {
+  margin: 0 0 6px 0;
+}
+
+.project-text p {
+  color: #444444;
+  margin: 0;
+}
+
+.project-text .year {
+  margin-top: 12px;
+}
+
+.project-card:hover {
+  border-color: #111111;
+}
+
+/* Profile photo: white background, local file.
+   object-fit: cover fills the box without stretching.
+   max-width keeps it responsive on small phones. */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-photo {
+  display: block;
+  width: 120px;
+  height: 150px;
+  max-width: 100%;
+  object-fit: cover;
+  border: 1px solid #111111;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.hero .profile-photo {
+  margin-bottom: 20px;
+}
+
+/* Contact platform rows */
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.contact-row img {
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+.contact-row strong {
+  display: block;
+}
+
+.contact-row span {
+  color: #444444;
+  font-size: 14px;
+  /* Handles like github.com/HaiQuazu are one long
+     word, so let them break instead of overflowing. */
+  overflow-wrap: break-word;
+}
+
+.contact-row:hover {
+  background-color: #f5f5f5;
+  border-color: #111111;
+  color: #111111;
+}
+
+/* Contact form */
+form {
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 22px;
+  margin-top: 28px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #111111;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+button {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+  border-radius: 4px;
+  padding: 11px 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 32px 0;
+  margin-top: 24px;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+.site-footer p {
+  margin: 6px 0;
+}
+
+/* Menu and Dark/Light buttons in the header.
+   The Menu button is hidden on desktop and only
+   shown on phones (see the phone layout below). */
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Dark and Menu buttons sit together at the right of
+   the header, on the same row as the logo */
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#menu-button {
+  display: none;
+  background-color: #ffffff;
+  color: #111111;
+  padding: 7px 14px;
+}
+
+#theme-button {
+  background-color: #ffffff;
+  color: #111111;
+  padding: 7px 14px;
+}
+
+#menu-button:hover,
+#theme-button:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+/* Project filter buttons (JavaScript shows and hides
+   the project cards). The clicked button is black. */
+.filter-row {
+  display: flex;
+  gap: 8px;
+  /* nowrap: All / Web / Mobile always stay in
+     one row, never two on top and one below. */
+  flex-wrap: nowrap;
+  margin-bottom: 20px;
+}
+
+.filter-button {
+  background-color: #ffffff;
+  color: #111111;
+  padding: 8px 16px;
+  /* flex: 1 means every button gets the same width,
+     so the three buttons share the row equally. */
+  flex: 1;
+  min-width: 0;
+}
+
+.filter-button:hover {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.filter-button.active {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+/* JavaScript adds this class to hide a project card.
+   I write .project-card.hidden (two classes together)
+   so this rule is stronger than the normal
+   .project-card rule and the card really disappears
+   when I click a category like Web or Mobile. */
+.project-card.hidden {
+  display: none;
+}
+
+/* Thank-you message under the contact form */
+#form-message {
+  font-weight: bold;
+  margin: 16px 0 0 0;
+}
+
+/* The "Open in email app" link starts hidden.
+   .btn sets display: inline-block, which would beat
+   the hidden attribute, so this rule hides it until
+   JavaScript removes hidden. */
+#form-email-link[hidden] {
+  display: none;
+}
+
+/* ----------------------------------------------------
+   Dark mode
+   JavaScript adds the class "dark" to body. Every rule
+   below starts with body.dark, so it only works then.
+   The icons keep their colours. The project picture
+   area turns dark grey, so a phone screenshot still
+   stands out without a bright white box around it.
+   ---------------------------------------------------- */
+body.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* White focus outline on the black background */
+body.dark :focus-visible {
+  outline-color: #ffffff;
+}
+
+body.dark a {
+  color: #ffffff;
+}
+
+body.dark .site-header {
+  background-color: #000000;
+  border-bottom: 1px solid #444444;
+}
+
+body.dark .logo-box {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark .nav-list a {
+  color: #bbbbbb;
+}
+
+body.dark .nav-list a:hover,
+body.dark .nav-list a.active {
+  color: #ffffff;
+}
+
+body.dark #menu-button,
+body.dark #theme-button {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+body.dark #menu-button:hover,
+body.dark #theme-button:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark .hero,
+body.dark .page-title {
+  border-bottom: 1px solid #444444;
+}
+
+body.dark .label,
+body.dark .skill-group h3,
+body.dark .year {
+  color: #bbbbbb;
+}
+
+body.dark .intro,
+body.dark .page-title p,
+body.dark .lead,
+body.dark .box p,
+body.dark .list-row p,
+body.dark .project-text p,
+body.dark .contact-row span {
+  color: #dddddd;
+}
+
+body.dark .section-head {
+  border-top: 2px solid #ffffff;
+}
+
+body.dark .box,
+body.dark .skill,
+body.dark .project-card,
+body.dark .contact-row,
+body.dark form {
+  border-color: #444444;
+  background-color: #000000;
+}
+
+body.dark .skill:hover,
+body.dark .contact-row:hover {
+  background-color: #222222;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Icons stay transparent in dark mode too: no white
+   square behind them, only the coloured logo on the
+   black card. */
+body.dark .skill img,
+body.dark .contact-row img {
+  background-color: transparent;
+}
+
+/* The GitHub logo is black, so on a black card it would
+   disappear. invert(1) turns black into white, only for
+   this one icon and only in dark mode. */
+body.dark .github-icon {
+  filter: invert(1);
+}
+
+body.dark .project-card:hover {
+  border-color: #ffffff;
+}
+
+body.dark .project-picture-box {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #444444;
+}
+
+
+body.dark .list-row {
+  border-top: 1px solid #444444;
+}
+
+body.dark .tag {
+  border-color: #ffffff;
+}
+
+body.dark .btn {
+  border-color: #ffffff;
+}
+
+body.dark .btn-black {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark .btn-white {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.dark .btn:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.dark .btn-white:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark .filter-button {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+body.dark .filter-button:hover,
+body.dark .filter-button.active {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark .profile-photo {
+  border-color: #ffffff;
+}
+
+body.dark input,
+body.dark textarea {
+  background-color: #111111;
+  color: #ffffff;
+  border-color: #444444;
+}
+
+body.dark button {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+body.dark button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.dark .site-footer {
+  background-color: #000000;
+  border-top: 1px solid #444444;
+}
+
+
+/* ----------------------------------------------------
+   Responsive design
+   The rules above are the desktop layout (wider than
+   900px): skills and projects sit in many columns.
+   The three media queries below change the layout when
+   the screen gets smaller. A media query means:
+   "use these rules only when the screen is this wide
+   or smaller". The grids keep their desktop
+   repeat(auto-fit, minmax(...)) rule, and each media
+   query below simply overrides the number of columns,
+   so the layout is easy to predict and explain.
+   ---------------------------------------------------- */
+
+/* Tablet: 900px or smaller */
+@media (max-width: 900px) {
+  .hero {
+    padding: 56px 0 44px 0;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .page-title {
+    padding: 44px 0 32px 0;
+  }
+
+  .page-title h1 {
+    font-size: 36px;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  /* Two project cards in a row on a tablet */
+  .project-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Three skill boxes in a row on a tablet */
+  .skill-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .box-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Phone: 640px or smaller */
+@media (max-width: 640px) {
+  /* Smaller header padding on phones, so the logo,
+     Dark button and Menu button fit on one row
+     with room to spare. */
+  .nav-wrap {
+    padding: 10px 16px;
+    gap: 8px;
+  }
+
+  .hero {
+    padding: 44px 0 36px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .role {
+    font-size: 18px;
+  }
+
+  .page-title {
+    padding: 36px 0 28px 0;
+  }
+
+  .page-title h1 {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 36px 0;
+  }
+
+  .section-head h2 {
+    font-size: 24px;
+  }
+
+  /* Show the Menu button on phones. 44px tall buttons
+     are easy to tap with a finger. */
+  #menu-button {
+    display: block;
+    min-height: 44px;
+  }
+
+  #theme-button {
+    min-height: 44px;
+  }
+
+  /* On a phone the logo and buttons stay on the first
+     row, and the menu links drop to a full-width row
+     underneath them */
+  nav {
+    order: 3;
+    width: 100%;
+  }
+
+  .header-buttons {
+    order: 2;
+  }
+
+  /* When JavaScript is running (body has class "js"),
+     the menu starts closed on phones. The Menu button
+     adds "open" to show it as a full-width column.
+     Without JavaScript the menu stays visible, so the
+     links always work. */
+  body.js .nav-list {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+    padding-top: 6px;
+  }
+
+  body.js .nav-list.open {
+    display: flex;
+  }
+
+  .nav-list li {
+    width: 100%;
+  }
+
+  /* Each menu link is a tall, full-width tap target */
+  .nav-list a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    width: 100%;
+  }
+
+  /* Hero buttons stack and fill the width */
+  .btn-row {
+    flex-direction: column;
+  }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    text-align: center;
+  }
+
+  /* Two skill boxes in a row on a phone */
+  .skill-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* One project card in a row on a phone */
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .box-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Filter buttons: one equal row, tall enough to tap */
+  .filter-button {
+    min-height: 44px;
+    padding: 8px 6px;
+  }
+
+  .list-row {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .profile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Contact rows stack: icon on top, text below */
+  .contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  form {
+    padding: 18px;
+  }
+
+  /* Form fields fill the width and are easy to tap.
+     16px text also stops phones zooming in by themselves
+     when you tap a field. */
+  input,
+  textarea {
+    width: 100%;
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  form button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  /* Footer lines stack in a column */
+  .site-footer .container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .site-footer a {
+    display: inline-block;
+    padding: 8px 4px;
+  }
+}
+
+/* Small phone: 420px or smaller */
+@media (max-width: 420px) {
+  /* Less side padding, so the content gets more room */
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-wrap {
+    padding: 10px 12px;
+  }
+
+  .logo {
+    gap: 7px;
+  }
+
+  .hero {
+    padding: 36px 0 30px 0;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .role {
+    font-size: 17px;
+  }
+
+  .page-title h1 {
+    font-size: 28px;
+  }
+
+  /* Still two skill boxes in a row, just smaller */
+  .skill-grid {
+    gap: 10px;
+  }
+
+  .skill {
+    padding: 14px 8px;
+  }
+
+  .skill img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .skill p {
+    font-size: 13px;
+  }
+
+  /* Filter buttons still one equal row on a small
+     phone: smaller text so Mobile fits. */
+  .filter-button {
+    font-size: 14px;
+    padding: 8px 4px;
+  }
+
+  .box,
+  .project-text {
+    padding: 16px;
+  }
+
+  form {
+    padding: 16px;
+  }
+
+  #menu-button,
+  #theme-button {
+    padding: 7px 10px;
+  }
+}
+
+/* ----------------------------------------------------
+   Reduced motion
+   Some people set their phone or computer to reduce
+   movement. This media query asks the device: if the
+   user wants less motion, turn off smooth scrolling
+   and any transitions or animations.
+   ---------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none;
+    animation: none;
+  }
+}
