@@ -1170,3 +1170,20 @@ body.dark .site-footer {
   .hero-flex { flex-direction: column; align-items: flex-start; gap: 24px; }
   .hero .profile-photo { width: 220px; height: 275px; align-self: center; }
 }
+
+/* iOS / macOS round style: bigger border-radius
+   makes cards and buttons look soft and modern. */
+.skill, .project-card, .contact-row, .journey-row,
+.about-fact, .profile-photo {
+  border-radius: 20px;
+}
+.project-picture-box {
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+}
+.btn, .filter-button, #menu-button, #theme-button {
+  border-radius: 999px;
+}
+input, textarea {
+  border-radius: 12px;
+}
