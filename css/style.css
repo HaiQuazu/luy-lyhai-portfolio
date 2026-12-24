@@ -1189,3 +1189,35 @@ input, textarea {
 }
 .tag { border-radius: 999px; }
 .box { border-radius: 20px; }
+
+/* Taller footer */
+.site-footer { padding: 48px 0 36px 0; margin-top: 40px; }
+.site-footer p { margin: 10px 0; }
+.footer-contacts a { font-weight: bold; }
+
+/* Simple animation: fade up when page loads,
+   and lift a little when mouse is over a card.
+   transition makes the change smooth. */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero, .section, .page-title { animation: fade-up 0.7s ease both; }
+.box, .skill, .project-card, .contact-row {
+  transition: transform 0.25s ease;
+}
+.box:hover, .skill:hover, .project-card:hover, .contact-row:hover {
+  transform: translateY(-5px);
+}
+.btn, .filter-button { transition: transform 0.2s ease; }
+.btn:hover, .filter-button:hover { transform: translateY(-2px); }
+/* Animation on whole website */
+.nav-list a, .tag, .site-footer a { transition: transform 0.2s ease, opacity 0.2s ease; }
+.nav-list a:hover, .site-footer a:hover { opacity: 0.65; }
+.tag:hover { transform: translateY(-2px); }
+.profile-photo { transition: transform 0.3s ease; }
+.profile-photo:hover { transform: scale(1.02); }
+.site-footer { animation: fade-up 0.7s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
