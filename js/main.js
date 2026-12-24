@@ -91,7 +91,11 @@ if (themeButton) {
   // The button can still change it afterwards.
   const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 
-  if (systemDark.matches) {
+  // Remember the choice: localStorage saves it in
+  // the browser, so other pages keep Dark or Light.
+  const savedTheme = localStorage.getItem("theme");
+
+  if (savedTheme === "dark" || (!savedTheme && systemDark.matches)) {
     document.body.classList.add("dark");
     themeButton.textContent = "Light";
   }
@@ -101,8 +105,10 @@ if (themeButton) {
 
     if (document.body.classList.contains("dark")) {
       themeButton.textContent = "Light";
+      localStorage.setItem("theme", "dark");
     } else {
       themeButton.textContent = "Dark";
+      localStorage.setItem("theme", "light");
     }
   });
 }
