@@ -1354,3 +1354,4 @@ body:not(.dark) #theme-button .icon-sun { opacity: 1; }
 body.dark #theme-button { background: transparent; }
 body.dark #theme-button .icon-moon { opacity: 1; }
 #theme-button .icon-moon svg { transform: scale(1.35); }
+#theme-button .icon-moon svg { transform: none; }
