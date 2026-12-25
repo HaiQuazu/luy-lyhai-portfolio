@@ -1305,3 +1305,6 @@ body.dark .project-picture-box { background: #111111; }
 /* Project card image 16:9 top */
 .project-picture-box { aspect-ratio: 16 / 9; border-radius: 20px 20px 0 0; }
 .project-picture { object-fit: contain; }
+/* Inset project image frame */
+.project-picture-box { aspect-ratio: auto; margin: 14px 14px 0; border-radius: 16px; overflow: hidden; background: transparent; }
+.project-picture { width: 100%; height: auto; object-fit: contain; display: block; }
