@@ -1302,3 +1302,6 @@ body.dark .contact-card img[src$="github.svg"] { filter: invert(1); }
 .project-picture-box { aspect-ratio: 4 / 3; overflow: hidden; border-radius: 16px; background: #f5f5f5; }
 .project-picture { width: 100%; height: 100%; object-fit: contain; display: block; }
 body.dark .project-picture-box { background: #111111; }
+/* Project card image 16:9 top */
+.project-picture-box { aspect-ratio: 16 / 9; border-radius: 20px 20px 0 0; }
+.project-picture { object-fit: contain; }
