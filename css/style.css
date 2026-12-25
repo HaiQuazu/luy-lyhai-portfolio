@@ -1308,3 +1308,4 @@ body.dark .project-picture-box { background: #111111; }
 /* Inset project image frame */
 .project-picture-box { aspect-ratio: auto; margin: 14px 14px 0; border-radius: 16px; overflow: hidden; background: transparent; }
 .project-picture { width: 100%; height: auto; object-fit: contain; display: block; }
+@media (min-width: 1200px) { .project-text p { overflow-wrap: anywhere; } }
