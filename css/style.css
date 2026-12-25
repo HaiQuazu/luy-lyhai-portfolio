@@ -1311,3 +1311,4 @@ body.dark .project-picture-box { background: #111111; }
 @media (min-width: 1200px) { .project-text p { overflow-wrap: anywhere; } }
 .project-card { border-radius: 24px; }
 .project-picture-box, .project-picture { border-radius: 12px; }
+#theme-button, #menu-button { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 999px; font-size: 20px; line-height: 1; }
