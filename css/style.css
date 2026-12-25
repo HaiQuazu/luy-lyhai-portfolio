@@ -1312,3 +1312,7 @@ body.dark .project-picture-box { background: #111111; }
 .project-card { border-radius: 24px; }
 .project-picture-box, .project-picture { border-radius: 12px; }
 #theme-button, #menu-button { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 999px; font-size: 20px; line-height: 1; }
+#theme-button svg, #menu-button svg { width: 22px; height: 22px; display: block; margin: auto; }
+.icon-sun { display: none; }
+body.dark .icon-sun { display: block; }
+body.dark .icon-moon { display: none; }
