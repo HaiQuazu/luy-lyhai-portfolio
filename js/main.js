@@ -97,17 +97,17 @@ if (themeButton) {
 
   if (savedTheme === "dark" || (!savedTheme && systemDark.matches)) {
     document.body.classList.add("dark");
-    themeButton.textContent = "Light";
+    themeButton.textContent = "☀"; themeButton.setAttribute("aria-label", "Light mode");
   }
 
   themeButton.addEventListener("click", function () {
     document.body.classList.toggle("dark");
 
     if (document.body.classList.contains("dark")) {
-      themeButton.textContent = "Light";
+      themeButton.textContent = "☀"; themeButton.setAttribute("aria-label", "Light mode");
       localStorage.setItem("theme", "dark");
     } else {
-      themeButton.textContent = "Dark";
+      themeButton.textContent = "☾"; themeButton.setAttribute("aria-label", "Dark mode");
       localStorage.setItem("theme", "light");
     }
   });
