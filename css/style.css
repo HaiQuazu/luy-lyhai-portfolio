@@ -1358,3 +1358,8 @@ body.dark #theme-button .icon-moon { opacity: 1; }
 #theme-button .icon-moon svg { transform: scale(.85); }
 #menu-button svg, #theme-button svg { width: 20px; height: 20px; }
 #theme-button .icon-moon svg { transform: scale(.92); }
+/* Final polish hover */
+.project-card { transition: transform .3s ease-out, box-shadow .3s ease-out; }
+.project-card img { transition: transform .3s ease-out; }
+@media (hover:hover) { .project-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.14); } .project-card:hover img { transform: scale(1.03); } }
+@media (hover:none) { .project-card:hover { transform:none; box-shadow:none; } .project-card:hover img { transform:none; } }
