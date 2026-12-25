@@ -1346,3 +1346,10 @@ a, button { transition: opacity 200ms ease, background-color 200ms ease, color 2
 body:not(.dark) #theme-button .icon-sun { background: #ffffff; opacity: 1; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
 body.dark #theme-button { background: #333333; color: #ffffff; }
 body.dark #theme-button .icon-moon { background: #555555; opacity: 1; }
+/* Back to previous theme pill */
+#theme-button { background: transparent; border: 1px solid currentColor; padding: 0 8px; }
+#theme-button::after { display: block; }
+#theme-button .icon-sun, #theme-button .icon-moon { flex: none; height: auto; background: transparent !important; box-shadow: none !important; }
+body:not(.dark) #theme-button .icon-sun { opacity: 1; }
+body.dark #theme-button { background: transparent; }
+body.dark #theme-button .icon-moon { opacity: 1; }
