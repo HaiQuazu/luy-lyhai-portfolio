@@ -1356,3 +1356,5 @@ body.dark #theme-button .icon-moon { opacity: 1; }
 #theme-button .icon-moon svg { transform: scale(1.35); }
 #theme-button .icon-moon svg { transform: none; }
 #theme-button .icon-moon svg { transform: scale(.85); }
+#menu-button svg, #theme-button svg { width: 20px; height: 20px; }
+#theme-button .icon-moon svg { transform: scale(.92); }
