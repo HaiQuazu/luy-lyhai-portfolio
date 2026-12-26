@@ -223,3 +223,20 @@ if ("IntersectionObserver" in window) {
   }, { threshold: 0.12 });
   revealItems.forEach(function (item) { item.classList.add("reveal"); observer.observe(item); });
 }
+
+// Underline the menu link for the section on screen
+(function () {
+  const home = document.querySelector('.nav-list a[href="index.html"].active');
+  const links = document.querySelectorAll('.nav-list a[href*="#"]');
+  if (!home || !links.length) return;
+  function update() {
+    let current = home;
+    links.forEach(function (link) {
+      const section = document.querySelector("#" + link.getAttribute("href").split("#")[1]);
+      if (section && section.getBoundingClientRect().top <= window.innerHeight * 0.4) current = link;
+    });
+    [home, ...links].forEach(function (link) { link.classList.toggle("active", link === current); });
+  }
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+})();
