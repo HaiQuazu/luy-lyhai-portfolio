@@ -1393,3 +1393,4 @@ body.dark .site-footer .container { background:#fff; color:#000; }
 .footer-label { text-transform:none; letter-spacing:0; font-size:16px; }
 @media(max-width:700px){.site-footer .container{padding:28px 22px}}
 body.dark .footer-contacts img[src*="github"] { filter:none; }
+body.dark .site-footer a, body.dark .site-footer p { color:#000 !important; }
