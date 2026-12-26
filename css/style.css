@@ -1373,3 +1373,7 @@ body.dark #theme-button .icon-moon { opacity: 1; }
 .footer-nav a:hover, .footer-contacts a:hover { opacity: 1; transform: translateX(3px); }
 .footer-bottom { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid rgba(128,128,128,.25); padding-top: 24px; margin-top: 24px; }
 @media (max-width: 700px) { .site-footer .container { grid-template-columns: 1fr 1fr; } .site-footer .container > p:first-child { grid-column: 1 / -1; } .footer-bottom { flex-direction: column; } }
+.footer-col .footer-label { margin-bottom: 14px; }
+.footer-contacts a { display: inline-flex; align-items: center; gap: 8px; }
+.footer-contacts img { width: 18px; height: 18px; }
+body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
