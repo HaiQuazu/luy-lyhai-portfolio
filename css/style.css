@@ -1377,3 +1377,8 @@ body.dark #theme-button .icon-moon { opacity: 1; }
 .footer-contacts a { display: inline-flex; align-items: center; gap: 8px; }
 .footer-contacts img { width: 18px; height: 18px; }
 body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
+/* Footer compact fix */
+.site-footer { padding: 40px 0 24px; }
+.footer-nav, .footer-contacts { gap: 2px; }
+.footer-nav a, .footer-contacts a { margin: 0 !important; padding: 4px 0; line-height: 1.4; min-height: 0 !important; }
+.footer-bottom { margin-top: 16px; padding-top: 16px; }
