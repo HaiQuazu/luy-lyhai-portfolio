@@ -1334,3 +1334,11 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
   .site-footer .container { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
 }
+
+/* Header fixes */
+#menu-button[aria-expanded="true"] { position: relative; }
+#menu-button[aria-expanded="true"] svg { visibility: hidden; }
+#menu-button[aria-expanded="true"]::after { content: "\2715"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 18px; }
+@media (min-width: 769px) {
+  .nav-list a { display: inline-block; padding-block: 8px; }
+}
