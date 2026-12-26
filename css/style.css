@@ -1394,3 +1394,7 @@ body.dark .site-footer .container { background:#fff; color:#000; }
 @media(max-width:700px){.site-footer .container{padding:28px 22px}}
 body.dark .footer-contacts img[src*="github"] { filter:none; }
 body.dark .site-footer a, body.dark .site-footer p { color:#000 !important; }
+/* Footer always black panel */
+body.dark .site-footer .container { background:#000; color:#fff; }
+body.dark .site-footer a, body.dark .site-footer p { color:#fff !important; }
+body.dark .footer-contacts img[src*="github"] { filter:invert(1); }
