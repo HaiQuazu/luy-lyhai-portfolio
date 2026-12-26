@@ -1382,3 +1382,14 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 .footer-nav, .footer-contacts { gap: 2px; }
 .footer-nav a, .footer-contacts a { margin: 0 !important; padding: 4px 0; line-height: 1.4; min-height: 0 !important; }
 .footer-bottom { margin-top: 16px; padding-top: 16px; }
+/* Footer panel */
+.site-footer { border:0; padding:24px 16px 32px; background:transparent !important; }
+.site-footer .container { background:#000; color:#fff; border-radius:24px; padding:40px; }
+body.dark .site-footer .container { background:#fff; color:#000; }
+.footer-name { font-size:30px; font-weight:700; margin:0 0 6px; }
+.footer-role { font-size:18px; margin:0 0 18px; opacity:.9; }
+.footer-tagline { opacity:.65; max-width:280px; line-height:1.5; }
+.site-footer a { color:inherit; }
+.footer-label { text-transform:none; letter-spacing:0; font-size:16px; }
+@media(max-width:700px){.site-footer .container{padding:28px 22px}}
+body.dark .footer-contacts img[src*="github"] { filter:none; }
