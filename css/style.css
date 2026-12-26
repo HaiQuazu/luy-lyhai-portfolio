@@ -1345,3 +1345,6 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 @media (max-width: 900px) {
   body.js .nav-wrap { row-gap: 0; }
 }
+.footer-bottom { flex-wrap: nowrap; align-items: center; }
+.footer-bottom p { flex: 1; }
+.footer-bottom a { white-space: nowrap; margin-left: auto; }
