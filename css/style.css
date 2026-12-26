@@ -1342,3 +1342,6 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 @media (min-width: 769px) {
   .nav-list a { display: inline-block; padding-block: 8px; }
 }
+@media (max-width: 900px) {
+  body.js .nav-wrap { row-gap: 0; }
+}
