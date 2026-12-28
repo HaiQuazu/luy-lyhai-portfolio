@@ -29,7 +29,9 @@ if (menuButton && navList) {
   // and tells screen readers the menu is closed.
   function closeMenu() {
     navList.classList.remove("open");
+    document.body.classList.remove("menu-open");
     menuButton.setAttribute("aria-expanded", false);
+    menuButton.setAttribute("aria-label", "Menu");
   }
 
   menuButton.addEventListener("click", function () {
@@ -39,7 +41,9 @@ if (menuButton && navList) {
     // contains() returns true or false, and setAttribute
     // writes it as aria-expanded="true" or "false".
     const isOpen = navList.classList.contains("open");
+    document.body.classList.toggle("menu-open", isOpen);
     menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Menu");
   });
 
   // Close the menu when you tap a link in it, so the
@@ -69,11 +73,7 @@ if (menuButton && navList) {
     }
   });
 
-  // Close the menu when the page scrolls, so it does
-  // not cover the content while you read.
-  // { passive: true } tells the browser this listener
-  // will not stop the scroll, so scrolling stays fast.
-  window.addEventListener("scroll", closeMenu, { passive: true });
+  window.addEventListener("pageshow", closeMenu);
 }
 
 // ----------------------------------------------------
@@ -226,18 +226,14 @@ if ("IntersectionObserver" in window) {
 
 // Underline the menu link for the section on screen
 (function () {
-  const home = document.querySelector('.nav-list a[href="index.html"].active');
-  const links = document.querySelectorAll('.nav-list a[href*="#"]');
-  if (!home || !links.length) return;
-  function update() {
-    let current = home;
-    links.forEach(function (link) {
-      const section = document.querySelector("#" + link.getAttribute("href").split("#")[1]);
-      if (section && section.getBoundingClientRect().top <= window.innerHeight * 0.4) current = link;
-    });
-    [home, ...links].forEach(function (link) { link.classList.toggle("active", link === current); });
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  update();
+  const map = [["top","index.html"],["about","about.html"],["skills","#skills"],["projects","projects.html"],["journey","#journey"]];
+  const pairs = map.map(function (p) { return [document.getElementById(p[0]), document.querySelector('.nav-list a[href="' + p[1] + '"]')]; }).filter(function (p) { return p[0] && p[1]; });
+  if (!pairs.length || !("IntersectionObserver" in window)) return;
+  const seen = new Set();
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
+    const current = pairs.filter(function (p) { return seen.has(p[0]); }).pop();
+    if (current) pairs.forEach(function (p) { p[1].classList.toggle("active", p === current); });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  pairs.forEach(function (p) { io.observe(p[0]); });
 })();
-

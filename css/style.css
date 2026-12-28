@@ -1290,16 +1290,10 @@ a, button { transition: opacity 200ms ease, background-color 200ms ease, color 2
 #theme-button .icon-sun { order: 1; }
 #theme-button .icon-moon { order: 2; }
 /* Muse appearance style theme pill */
-#theme-button { background: #e5e5e5; border-color: transparent; padding: 3px; }
-#theme-button::after { display: none; }
-#theme-button .icon-sun, #theme-button .icon-moon { flex: 1; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 999px; opacity: .55; }
-body:not(.dark) #theme-button .icon-sun { background: #ffffff; opacity: 1; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
-body.dark #theme-button { background: #333333; color: #ffffff; }
-body.dark #theme-button .icon-moon { background: #555555; opacity: 1; }
 /* Back to previous theme pill */
 #theme-button { background: transparent; border: 1px solid currentColor; padding: 0 8px; }
 #theme-button::after { display: block; }
-#theme-button .icon-sun, #theme-button .icon-moon { flex: none; height: auto; background: transparent !important; box-shadow: none !important; }
+#theme-button .icon-sun, #theme-button .icon-moon { flex: none; height: auto; background: transparent; box-shadow: none; }
 body:not(.dark) #theme-button .icon-sun { opacity: 1; }
 body.dark #theme-button { background: transparent; }
 body.dark #theme-button .icon-moon { opacity: 1; }
@@ -1378,15 +1372,15 @@ body.dark img[src*="github"] { filter: invert(1) !important; }
 .profile-photo { animation: profile-fade 0.6s ease backwards; }
 @media (prefers-reduced-motion: reduce) { .profile-photo { animation: none; } }
 
-header { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
-.site-header { background: rgba(255,255,255,0.75) !important; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 body.dark .site-header { background: rgba(0,0,0,0.75) !important; }
 
-#theme-button, body.dark #theme-button { background: transparent !important; transition: none !important; }
 
-.site-header { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: #ffffff !important; }
-body.dark .site-header { background: #000000 !important; }
 
-#theme-button { color: #000000 !important; border-color: #000000 !important; opacity: 1 !important; }
-body.dark #theme-button { color: #ffffff !important; border-color: #ffffff !important; }
 #theme-button svg { opacity: 1 !important; }
+/* Header refinement: solid header, instant theme, locked menu */
+.site-header { background: #ffffff; }
+body.dark .site-header { background: #000000; }
+#theme-button { color: #000000; border-color: #000000; background: transparent; transition: none; }
+body.dark #theme-button { color: #ffffff; border-color: #ffffff; background: transparent; }
+body.menu-open { overflow: hidden; }
+@media (hover: none) { .nav-list a:hover, #menu-button:hover, #theme-button:hover { opacity: 1; } }
