@@ -26,14 +26,15 @@ Skills are shown in two groups, languages first:
 - Languages: Dart, Kotlin, Java, C#, C++, PHP,
   JavaScript, HTML, CSS
 - Frameworks & Tools: Flutter, Laravel, Node.js,
-  Postman, VS Code, Android Studio
+  Postman, VS Code, Visual Studio, Android Studio,
+  Bootstrap, Firebase, Git, GitHub
 
 Every icon is a local SVG file in `images/icons/`, in its
 original brand colour. No icon is loaded from the network,
 so the icons still show when you are offline.
 
 Skill icons are from Devicon. Contact icons (GitHub,
-Gmail, Telegram, Facebook) are from Simple Icons. My profile
+Gmail, Telegram, Facebook, LinkedIn) are from Simple Icons. My profile
 photo is the local file `images/profile.jpg` with a
 white background, shown on the Home and About pages.
 
@@ -60,9 +61,8 @@ The Home page shows all of my learning by year:
 - Telegram: @luylyhai
 - Facebook: facebook.com/luylyhai115
   (https://www.facebook.com/luylyhai115)
-- LinkedIn: I do not have one yet, so it is not shown
-  on the site. Add it later when I make an account
-  (the local icon file is still in `images/icons/`).
+- LinkedIn: linkedin.com/in/luy-lyhai-b9b76b458
+  (https://www.linkedin.com/in/luy-lyhai-b9b76b458)
 
 ## How to open the website
 
@@ -102,7 +102,7 @@ luy-lyhai-portfolio/
                    shirtshop-collage-ui.jpg (3 app screens),
                    salad-collage-caprese-ui.jpg (3 app screens),
                    edu-admin-collage-full-ui.jpg (3 app screens),
-                   portfolio-website.jpg (real screenshot
+                   portfolio-home.jpg (real screenshot
                    of the home page)
   README.md        This file
 ```
@@ -293,7 +293,7 @@ Home page and the Projects page. The pictures are in
 - `edu-admin-collage-full-ui.jpg` - Edu Admin App (3 real app
   screens side by side in one picture, done).
   Code: https://github.com/EduManageTeam/edu_admin_app
-- `portfolio-website.jpg` - Personal Portfolio Website
+- `portfolio-home.jpg` - Personal Portfolio Website
   (real screenshot of this website's home page, done)
 
 To use your real screenshot instead:
@@ -331,7 +331,7 @@ Done:
 - [x] GitHub: github.com/HaiQuazu
 - [x] Telegram: @luylyhai
 - [x] Facebook: facebook.com/luylyhai115
-- [x] LinkedIn removed for now (no account yet);
+- [x] LinkedIn shown;
       add it later when I make one
 - [x] Learning Journey timeline on the Home page:
       2023 C++ first, HTML, CSS, JavaScript; 2024 Java,
@@ -363,7 +363,7 @@ Still to do:
       and GitHub link
 - [x] Personal Portfolio Website project with real
       home page screenshot
-      (`images/projects/portfolio-website.jpg`)
+      (`images/projects/portfolio-home.jpg`)
 - [ ] `index.html` - change the hero intro sentence
       to my own words (search for `EDIT` near it)
 - [ ] Check the teacher's Google Form requirements
@@ -371,3 +371,5 @@ Still to do:
       follows them. The contact form has no server;
       JavaScript prepares a `mailto:` email and shows
       an "Open in email app" button
+
+Project pictures have a scroll zoom effect as they enter the screen.
