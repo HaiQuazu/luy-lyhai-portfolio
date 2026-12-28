@@ -1357,6 +1357,6 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
   animation-range: entry 0% cover 40%;
 }
 @keyframes scroll-zoom {
-  from { transform: scale(0.9); }
+  from { transform: scale(0.95); }
   to   { transform: scale(1); }
 }
