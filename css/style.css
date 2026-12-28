@@ -1377,3 +1377,7 @@ body.dark img[src*="github"] { filter: invert(1) !important; }
 @keyframes profile-fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 .profile-photo { animation: profile-fade 0.6s ease backwards; }
 @media (prefers-reduced-motion: reduce) { .profile-photo { animation: none; } }
+
+header { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.site-header { background: rgba(255,255,255,0.75) !important; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+body.dark .site-header { background: rgba(0,0,0,0.75) !important; }
