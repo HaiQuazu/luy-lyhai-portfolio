@@ -1,5 +1,7 @@
 name: Restore zoom18
-on: workflow_dispatch
+on:
+  push:
+    branches: [HaiQuazu-patch-1]
 permissions:
   contents: write
 jobs:
