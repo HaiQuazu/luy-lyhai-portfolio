@@ -1383,3 +1383,8 @@ body.dark .site-header { background: #000000; }
 body.dark #theme-button { color: #ffffff; border-color: #ffffff; background: transparent; }
 body.menu-open { overflow: hidden; }
 @media (hover: none) { .nav-list a:hover, #menu-button:hover, #theme-button:hover { opacity: 1; } }
+
+html { background: #ffffff; color-scheme: light; }
+html.dark { background: #000000; color-scheme: dark; }
+body { background: #ffffff; }
+body.dark { background: #000000; }
