@@ -1,0 +1,20 @@
+name: Restore zoom18
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore files
+        run: |
+          git config user.name "HaiQuazu"
+          git config user.email "HaiQuazu@users.noreply.github.com"
+          git checkout 89af96f -- index.html about.html projects.html contact.html css/style.css js/main.js
+          git rm -q .github/workflows/restore-zoom18.yml
+          git add -A
+          git commit -m "Back header first version"
+          git push
