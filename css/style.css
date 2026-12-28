@@ -1383,3 +1383,6 @@ header { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 body.dark .site-header { background: rgba(0,0,0,0.75) !important; }
 
 #theme-button, body.dark #theme-button { background: transparent !important; transition: none !important; }
+
+.site-header { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: #ffffff !important; }
+body.dark .site-header { background: #000000 !important; }
