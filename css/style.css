@@ -1367,6 +1367,6 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 
 /* Profile image scroll zoom on phone */
 @media (max-width: 640px) {
-  .profile-photo { animation: profile-zoom linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
-  @keyframes profile-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+  .profile-photo { animation: profile-zoom linear both; animation-timeline: view(); animation-range: cover 0% cover 60%; }
+  @keyframes profile-zoom { from { transform: scale(1.12); } to { transform: scale(1); } }
 }
