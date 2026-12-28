@@ -1381,3 +1381,5 @@ body.dark img[src*="github"] { filter: invert(1) !important; }
 header { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .site-header { background: rgba(255,255,255,0.75) !important; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 body.dark .site-header { background: rgba(0,0,0,0.75) !important; }
+
+#theme-button, body.dark #theme-button { background: transparent !important; transition: none !important; }
