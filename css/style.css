@@ -1374,3 +1374,5 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 }
 
 body.dark .skill img[src*="github"] { filter: invert(1); }
+
+body.dark img[src*="github"] { filter: invert(1) !important; }
