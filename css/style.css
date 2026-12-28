@@ -1368,3 +1368,7 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 
 
 @media (max-width: 640px) { .project-card { opacity: 1 !important; transform: none !important; } }
+
+@media (max-width: 640px) {
+  .project-picture-box { animation: none; }
+}
