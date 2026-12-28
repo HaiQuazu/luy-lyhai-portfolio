@@ -240,3 +240,15 @@ if ("IntersectionObserver" in window) {
   window.addEventListener("scroll", update, { passive: true });
   update();
 })();
+
+// Project picture zoom on phone, every scroll up and down
+if (window.matchMedia('(max-width: 640px)').matches) {
+  const zoomPictures = document.querySelectorAll('.project-picture-box');
+  const updateZoom = () => zoomPictures.forEach((box) => {
+    const r = box.getBoundingClientRect();
+    const progress = Math.min(1, Math.max(0, (window.innerHeight - r.top) / (window.innerHeight * 0.7)));
+    box.style.transform = `scale(${0.85 + progress * 0.15})`;
+  });
+  window.addEventListener('scroll', updateZoom, { passive: true });
+  updateZoom();
+}
