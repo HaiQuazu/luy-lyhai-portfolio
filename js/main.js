@@ -96,12 +96,14 @@ if (themeButton) {
   const savedTheme = localStorage.getItem("theme");
 
   if (savedTheme === "dark" || (!savedTheme && systemDark.matches)) {
+    document.documentElement.classList.add("dark");
     document.body.classList.add("dark");
     themeButton.setAttribute("aria-label", "Light mode");
   }
 
   themeButton.addEventListener("click", function () {
-    document.body.classList.toggle("dark");
+    document.documentElement.classList.toggle("dark");
+    document.body.classList.toggle("dark", document.documentElement.classList.contains("dark"));
 
     if (document.body.classList.contains("dark")) {
       themeButton.setAttribute("aria-label", "Light mode");
