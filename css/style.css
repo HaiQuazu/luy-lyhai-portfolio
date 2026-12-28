@@ -1367,4 +1367,4 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 
 .project-picture-box { transform-origin: center top; }
 
-@media (max-width: 640px) { .project-picture-box { margin-top: 6px; } }
+@media (max-width: 640px) { .project-picture-box { margin-top: 10px; } }
