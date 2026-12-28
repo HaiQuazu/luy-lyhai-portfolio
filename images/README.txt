@@ -22,5 +22,7 @@ out, so only the app UI shows:
   (done). No GitHub link yet
 - edu-admin-collage-full-ui.jpg - Edu Admin App, 3 app screens
   (done)
-- portfolio-website.jpg - Personal Portfolio Website,
+- portfolio-home.jpg - Personal Portfolio Website,
   real screenshot of the home page (done)
+
+Project pictures have a scroll zoom effect as they enter the screen.
