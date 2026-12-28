@@ -1361,9 +1361,7 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
   to   { transform: scale(1); }
 }
 
-@media (max-width: 640px) {
-  .project-picture-box { animation: none; }
-}
+
 
 /* Profile image scroll zoom on phone */
 @media (max-width: 640px) {
