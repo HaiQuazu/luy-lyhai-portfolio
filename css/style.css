@@ -1348,3 +1348,15 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 .footer-bottom { flex-wrap: nowrap; align-items: center; }
 .footer-bottom p { flex: 1; }
 .footer-bottom a { white-space: nowrap; margin-left: auto; }
+
+/* Scroll zoom for project pictures */
+.project-card { view-timeline: --project-card; }
+.project-picture-box {
+  animation: scroll-zoom linear both;
+  animation-timeline: --project-card;
+  animation-range: entry 0% cover 40%;
+}
+@keyframes scroll-zoom {
+  from { transform: scale(0.9); }
+  to   { transform: scale(1); }
+}
