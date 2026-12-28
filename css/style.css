@@ -1364,3 +1364,5 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 
 
 
+
+.project-picture-box { transform-origin: center top; }
