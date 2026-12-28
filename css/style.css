@@ -565,10 +565,12 @@ nav {
   padding: 7px 14px;
 }
 
-#menu-button:hover,
-#theme-button:hover {
-  background-color: #111111;
-  color: #ffffff;
+@media (hover: hover) {
+  #menu-button:hover,
+  #theme-button:hover {
+    background-color: #111111;
+    color: #ffffff;
+  }
 }
 
 /* Project filter buttons (JavaScript shows and hides
@@ -672,10 +674,12 @@ body.dark #theme-button {
   border-color: #ffffff;
 }
 
-body.dark #menu-button:hover,
-body.dark #theme-button:hover {
-  background-color: #ffffff;
-  color: #000000;
+@media (hover: hover) {
+  body.dark #menu-button:hover,
+  body.dark #theme-button:hover {
+    background-color: #ffffff;
+    color: #000000;
+  }
 }
 
 body.dark .hero,
@@ -1377,3 +1381,13 @@ body.dark img[src*="github"] { filter: invert(1) !important; }
 @keyframes profile-fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
 .profile-photo { animation: profile-fade 0.6s ease backwards; }
 @media (prefers-reduced-motion: reduce) { .profile-photo { animation: none; } }
+
+/* Blurred header */
+.site-header {
+  background: rgba(255,255,255,.7) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+body.dark .site-header {
+  background: rgba(0,0,0,.65) !important;
+}
