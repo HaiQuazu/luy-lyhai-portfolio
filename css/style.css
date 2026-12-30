@@ -1392,20 +1392,20 @@ body.dark .site-header {
   background: rgba(0,0,0,.65) !important;
 }
 
-.site-header:has(.nav-list.open) .logo,
-.site-header:has(.nav-list.open) .nav-list a,
-.site-header:has(.nav-list.open) #theme-button,
-.site-header:has(.nav-list.open) #menu-button {
-  color: #ffffff;
-  border-color: #ffffff;
+/* Mobile Navigation - Glass Effect (matches header) */
+@media (max-width: 768px) {
+  .site-header:has(.nav-list.open) {
+    background: rgba(255,255,255,.7) !important;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+  body.dark .site-header:has(.nav-list.open) {
+    background: rgba(0,0,0,.65) !important;
+  }
 }
-
-/* Black see-through menu when open */
-.site-header:has(.nav-list.open) {
-  background: rgba(0,0,0,.65) !important;
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
+@supports not (backdrop-filter: blur(12px)) {
+  @media (max-width: 768px) {
+    .site-header:has(.nav-list.open) { background: rgba(255,255,255,.96) !important; }
+    body.dark .site-header:has(.nav-list.open) { background: rgba(0,0,0,.96) !important; }
+  }
 }
-.site-header:has(.nav-list.open) a,
-.site-header:has(.nav-list.open) button { color: #fff !important; }
-.site-header:has(.nav-list.open) button { background: transparent !important; border-color: #fff !important; }
