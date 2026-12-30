@@ -1392,13 +1392,6 @@ body.dark .site-header {
   background: rgba(0,0,0,.65) !important;
 }
 
-/* Open mobile menu: see-through black header */
-.site-header:has(.nav-list.open) {
-  background: rgba(0,0,0,.65) !important;
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
-  color: #ffffff;
-}
 .site-header:has(.nav-list.open) .logo,
 .site-header:has(.nav-list.open) .nav-list a,
 .site-header:has(.nav-list.open) #theme-button,
@@ -1406,3 +1399,13 @@ body.dark .site-header {
   color: #ffffff;
   border-color: #ffffff;
 }
+
+/* Black see-through menu when open */
+.site-header:has(.nav-list.open) {
+  background: rgba(0,0,0,.65) !important;
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.site-header:has(.nav-list.open) a,
+.site-header:has(.nav-list.open) button { color: #fff !important; }
+.site-header:has(.nav-list.open) button { background: transparent !important; border-color: #fff !important; }
