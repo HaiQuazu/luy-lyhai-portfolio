@@ -1353,16 +1353,19 @@ body.dark .footer-contacts img[src*="github"] { filter: invert(1); }
 .footer-bottom p { flex: 1; }
 .footer-bottom a { white-space: nowrap; margin-left: auto; }
 
-/* Scroll zoom for project pictures */
-.project-card { view-timeline: --project-card; }
-.project-picture-box {
-  animation: scroll-zoom linear both;
-  animation-timeline: --project-card;
-  animation-range: entry 0% cover 40%;
+/* Scroll zoom: the whole project card, border included */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .project-card {
+      animation: card-zoom linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+    }
+  }
 }
-@keyframes scroll-zoom {
-  from { transform: scale(0.945); }
-  to   { transform: scale(1); }
+@keyframes card-zoom {
+  from { scale: 0.85; }
+  to   { scale: 1; }
 }
 
 
