@@ -1391,3 +1391,11 @@ body.dark img[src*="github"] { filter: invert(1) !important; }
 body.dark .site-header {
   background: rgba(0,0,0,.65) !important;
 }
+
+/* Menu button see-through like the theme button */
+#menu-button,
+body.dark #menu-button { background: transparent !important; }
+@media (hover: hover) {
+  #menu-button:hover { background: #111 !important; }
+  body.dark #menu-button:hover { background: #fff !important; }
+}
