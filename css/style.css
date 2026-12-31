@@ -1399,3 +1399,10 @@ body.dark #menu-button { background: transparent !important; }
   #menu-button:hover { background: #111 !important; }
   body.dark #menu-button:hover { background: #fff !important; }
 }
+
+/* Project links on one row */
+.project-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.project-links p { margin: 0; }
+.project-links a { display: inline-block; padding: 10px 0; }
+.project-details summary::after { content: "▾"; margin-left: 6px; }
+.project-details[open] summary::after { content: "▴"; }
