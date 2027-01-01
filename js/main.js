@@ -242,10 +242,3 @@ if ("IntersectionObserver" in window) {
 })();
 
 
-// Demo video seek buttons
-document.querySelectorAll(".seek-button").forEach(function (button) {
-  button.addEventListener("click", function () {
-    const video = button.closest("details").querySelector("video");
-    if (video) video.currentTime = Math.max(0, video.currentTime + Number(button.dataset.seek));
-  });
-});
