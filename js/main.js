@@ -242,3 +242,12 @@ if ("IntersectionObserver" in window) {
 })();
 
 
+
+// Only one demo video plays at a time
+document.querySelectorAll(".demo-video").forEach(function (video) {
+  video.addEventListener("play", function () {
+    document.querySelectorAll(".demo-video").forEach(function (other) {
+      if (other !== video) other.pause();
+    });
+  });
+});
