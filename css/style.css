@@ -1409,3 +1409,5 @@ body.dark #menu-button { background: transparent !important; }
 .project-links a { display: inline-block; padding: 10px 0; }
 .project-details summary::after { content: "▾"; margin-left: 6px; }
 .project-details[open] summary::after { content: "▴"; }
+
+.demo-video { display: block; width: 100%; max-width: 320px; margin: 8px auto 0; border-radius: 12px; }
