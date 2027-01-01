@@ -1411,3 +1411,7 @@ body.dark #menu-button { background: transparent !important; }
 .project-details[open] summary::after { content: "▴"; }
 
 .demo-video { display: block; width: 100%; max-width: 320px; margin: 8px auto 0; border-radius: 12px; }
+
+.project-text .year { margin: 0 0 8px; }
+.project-details + .project-details { margin-top: 0; }
+.project-links { margin-top: 8px; }
