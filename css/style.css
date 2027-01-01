@@ -1416,6 +1416,3 @@ body.dark #menu-button { background: transparent !important; }
 .project-details + .project-details { margin-top: 0; }
 .project-links { margin-top: 8px; }
 
-.video-seek { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
-.seek-button { padding: 6px 14px; border: 1px solid #111; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
-body.dark .seek-button { border-color: #fff; }
