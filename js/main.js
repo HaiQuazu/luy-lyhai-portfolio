@@ -251,3 +251,22 @@ document.querySelectorAll(".demo-video").forEach(function (video) {
     });
   });
 });
+
+// Project cards pop in when they appear on screen
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const popObserver = new IntersectionObserver(function (entries) {
+    let order = 0;
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      const card = entry.target;
+      const delay = order++ * 150;
+      popObserver.unobserve(card);
+      setTimeout(function () { card.classList.add("pop-in"); }, delay);
+      setTimeout(function () { card.classList.remove("pop", "pop-in"); }, delay + 800);
+    });
+  }, { threshold: 0.2 });
+  document.querySelectorAll(".project-card").forEach(function (card) {
+    card.classList.add("pop");
+    popObserver.observe(card);
+  });
+}
