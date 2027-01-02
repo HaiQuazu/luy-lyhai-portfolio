@@ -1424,3 +1424,7 @@ body.dark #menu-button { background: transparent !important; }
 html, body { overscroll-behavior-y: none; }
 
 html { scroll-behavior: auto; }
+
+.project-card { animation: none; }
+.project-card.pop { scale: 0.8; translate: 0 60px; }
+.project-card.pop.pop-in { scale: 1; translate: 0 0; transition: scale .7s cubic-bezier(.34,1.56,.64,1), translate .7s cubic-bezier(.34,1.56,.64,1); }
