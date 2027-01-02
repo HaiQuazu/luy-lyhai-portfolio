@@ -1424,7 +1424,6 @@ body.dark #menu-button { background: transparent !important; }
 html, body { overscroll-behavior-y: none; }
 
 @media (min-width: 900px) {
-  .site-header, body.dark .site-header { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .project-card { animation: none; }
 }
 html { scroll-behavior: auto; }
