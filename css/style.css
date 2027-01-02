@@ -1420,3 +1420,5 @@ body.dark #menu-button { background: transparent !important; }
 .project-grid:has(.project-details[open]) { align-items: start; }
 .project-grid:has(.project-details[open]) > .project-card { height: auto; }
 .demo-video { width: auto; max-width: min(100%, 320px); max-height: 70vh; }
+
+html, body { overscroll-behavior-y: none; }
